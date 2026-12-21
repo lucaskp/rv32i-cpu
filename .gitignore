@@ -1,0 +1,5 @@
+tests/out/
+tests/sim
+tests/riscv-tests/
+*.vvp
+*.vcd
